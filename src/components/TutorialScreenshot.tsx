@@ -11,7 +11,7 @@ interface TutorialScreenshotProps {
   url?: string;
 }
 
-const TutorialScreenshot = ({ src, alt, caption, url = "app.bailo.be" }: TutorialScreenshotProps) => {
+const TutorialScreenshot = ({ src, alt, caption, url = "dashboard.bailo.be" }: TutorialScreenshotProps) => {
   const [hasError, setHasError] = useState(false);
   const [isZoomed, setIsZoomed] = useState(false);
   const { t } = useLanguage();

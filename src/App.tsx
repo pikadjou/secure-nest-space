@@ -66,6 +66,8 @@ const App = () => (
               <Route path="/tutorials/validate-application" element={<Suspense fallback={<div className="min-h-screen" />}><TutorialValidateApplication /></Suspense>} />
               <Route path="/tutorials/manage-application" element={<Suspense fallback={<div className="min-h-screen" />}><TutorialManageApplication /></Suspense>} />
               <Route path="/tutorials/reviews" element={<Suspense fallback={<div className="min-h-screen" />}><TutorialReviews /></Suspense>} />
+              <Route path="/redirect" element={<Suspense fallback={null}><Redirect /></Suspense>} />
+              {/* Ancienne adresse de la même page : les liens déjà diffusés continuent de fonctionner. */}
               <Route path="/go" element={<Suspense fallback={null}><Redirect /></Suspense>} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<Suspense fallback={<div className="min-h-screen" />}><NotFound /></Suspense>} />

@@ -3,7 +3,7 @@
 Bailo simplifie la relation locative grâce à des profils vérifiés, des avis certifiés et une gestion centralisée des documents. Louez en confiance.
 
 **URL :** https://www.bailo.be/  
-**Application :** https://app.bailo.be
+**Application :** https://dashboard.bailo.be
 
 ---
 

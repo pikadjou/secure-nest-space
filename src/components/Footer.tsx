@@ -15,7 +15,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 const Footer = () => {
   const { t } = useLanguage();
-  const features = siteData.features as Record<string, boolean>;
+  const features = siteData.featureFlags as Record<string, boolean>;
   const productLinks = siteData.footerLinks.product.filter(
     (link) => !("feature" in link) || features[(link as { feature?: string }).feature!]
   );

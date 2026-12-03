@@ -1,6 +1,10 @@
 import { useEffect } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 
+import siteData from "@/data/site.json";
+import { isLaunchMode } from "@/lib/launch";
+
+// Pages de la vitrine.
 const SCOPE_MAP: Record<string, string> = {
   // Tutorials
   "tutorials":                    "/tutorials",
@@ -25,13 +29,21 @@ const SCOPE_MAP: Record<string, string> = {
   "cgu":          "/terms",
 };
 
+// Pages de l'application : tant que le lancement n'a pas eu lieu, elles mènent à la page d'annonce.
+const APP_SCOPE_MAP: Record<string, string> = siteData.appUrls;
+
 const Redirect = () => {
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const scope = params.get("scope") ?? "";
 
   useEffect(() => {
-    const target = SCOPE_MAP[scope] ?? "/";
+    const appUrl = APP_SCOPE_MAP[scope];
+    if (appUrl && !isLaunchMode()) {
+      window.location.replace(appUrl);
+      return;
+    }
+    const target = appUrl ? "/launch" : (SCOPE_MAP[scope] ?? "/");
     navigate(target, { replace: true });
   }, [scope, navigate]);
 

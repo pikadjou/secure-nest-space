@@ -1,6 +1,6 @@
 # Bailo
 
-> Bailo est une plateforme belge de location immobilière sécurisée qui met en relation propriétaires et locataires. Elle repose sur la vérification d'identité (KYC), un système de réputation par avis vérifiés, et la sécurisation des échanges entre les deux parties. Disponible sur https://app.bailo.be.
+> Bailo est une plateforme belge de location immobilière sécurisée qui met en relation propriétaires et locataires. Elle repose sur la vérification d'identité (KYC), un système de réputation par avis vérifiés, et la sécurisation des échanges entre les deux parties. Disponible sur https://dashboard.bailo.be.
 
 ## Présentation du produit
 
@@ -16,10 +16,10 @@
 
 ## Application
 
-- [Plateforme](https://app.bailo.be): Application principale pour propriétaires et locataires.
-- [Inscription](https://app.bailo.be/signup): Créer un compte sur Bailo.
-- [Connexion](https://app.bailo.be/login): Se connecter à son espace Bailo.
-- [Démo](https://app.bailo.be/demo): Découvrir la plateforme sans inscription.
+- [Plateforme](https://dashboard.bailo.be): Application principale pour propriétaires et locataires.
+- [Inscription](https://dashboard.bailo.be/signin): Créer un compte sur Bailo.
+- [Connexion](https://dashboard.bailo.be/login): Se connecter à son espace Bailo.
+- [Démo](https://dashboard.bailo.be/demo): Découvrir la plateforme sans inscription.
 
 ## Articles de blog
 

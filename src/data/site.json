@@ -1,13 +1,19 @@
 {
   "launch": true,
-  "features": {
+  "featureFlags": {
     "tutorials": false
   },
   "externalUrls": {
-    "platform": "https://app.bailo.be",
-    "login": "https://app.bailo.be/login",
-    "signup": "https://app.bailo.be/signup",
-    "demo": "https://app.bailo.be/demo"
+    "platform": "/redirect?scope=platform",
+    "login": "/redirect?scope=login",
+    "signup": "/redirect?scope=signup",
+    "demo": "/redirect?scope=demo"
+  },
+  "appUrls": {
+    "platform": "https://dashboard.bailo.be",
+    "login": "https://dashboard.bailo.be/login",
+    "signup": "https://dashboard.bailo.be/signin",
+    "demo": "https://dashboard.bailo.be"
   },
   "partners": [],
   "navLinks": [

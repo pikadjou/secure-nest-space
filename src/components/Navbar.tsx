@@ -13,7 +13,7 @@ const Navbar = () => {
   const isHome = location.pathname === "/";
   const { t } = useLanguage();
 
-  const features = siteData.features as Record<string, boolean>;
+  const features = siteData.featureFlags as Record<string, boolean>;
 
   const navLinks = siteData.navLinks
     .filter((link) => !link.feature || features[link.feature])
