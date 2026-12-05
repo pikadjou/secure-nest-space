@@ -19,7 +19,7 @@
 - [Plateforme](https://dashboard.bailo.be): Application principale pour propriétaires et locataires.
 - [Inscription](https://dashboard.bailo.be/signin): Créer un compte sur Bailo.
 - [Connexion](https://dashboard.bailo.be/login): Se connecter à son espace Bailo.
-- [Démo](https://dashboard.bailo.be/demo): Découvrir la plateforme sans inscription.
+- [Démo](https://dashboard.bailo.be):Découvrir la plateforme sans inscription.
 
 ## Articles de blog
 
