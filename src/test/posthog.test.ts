@@ -50,7 +50,7 @@ describe("posthog", () => {
     expect(key).toBe("phc_test");
     expect(config.api_host).toBe(POSTHOG_HOST);
     expect(config.session_recording.maskAllInputs).toBe(true);
-    expect(client.register).toHaveBeenCalledWith({ app: "vitrine" });
+    expect(client.register).toHaveBeenCalledWith({ app: "vitrine", environment: "dev" });
     expect(client.opt_out_capturing).not.toHaveBeenCalled();
   });
 

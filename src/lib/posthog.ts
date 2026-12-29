@@ -79,7 +79,8 @@ const load = (key: string): Promise<void> => {
           return event;
         },
       });
-      posthog.register({ app: "vitrine" });
+      // Un seul projet PostHog pour la vitrine, l'application et l'API, dev et prod confondus.
+      posthog.register({ app: "vitrine", environment: import.meta.env.PROD ? "prod" : "dev" });
       client = posthog;
       if (!wanted) stop();
     })
