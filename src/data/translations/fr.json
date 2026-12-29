@@ -352,7 +352,7 @@
   "cookies.types.necessary.title": "Cookies nécessaires",
   "cookies.types.necessary.desc": "Ces cookies sont essentiels au fonctionnement du site. Ils permettent l'authentification, la sécurité et la mémorisation de vos préférences de langue.",
   "cookies.types.analytics.title": "Cookies d'analyse",
-  "cookies.types.analytics.desc": "Ces cookies nous aident à comprendre comment les visiteurs interagissent avec notre site en collectant des informations anonymes.",
+  "cookies.types.analytics.desc": "Ces cookies nous aident à comprendre comment les visiteurs utilisent le site : mesure de la fréquentation et enregistrement anonymisé de votre visite (champs de saisie masqués). Les enregistrements passent par PostHog, hébergé dans l'Union européenne.",
   "cookies.types.marketing.title": "Cookies marketing",
   "cookies.types.marketing.desc": "Ces cookies sont utilisés pour vous proposer des publicités pertinentes et mesurer l'efficacité de nos campagnes.",
   "cookies.types.preferences.title": "Cookies de préférences",

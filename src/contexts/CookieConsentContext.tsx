@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from "react";
 import { updateGtmConsent } from "@/lib/gtm";
+import { syncPosthogConsent } from "@/lib/posthog";
 
 export interface CookiePreferences {
   necessary: boolean; // Always true, cannot be disabled
@@ -48,6 +49,7 @@ export const CookieConsentProvider = ({ children }: { children: ReactNode }) => 
         setHasConsented(true);
         setShowBanner(false);
         updateGtmConsent(restored);
+        void syncPosthogConsent(restored.analytics);
       } catch {
         setShowBanner(true);
       }
@@ -65,6 +67,7 @@ export const CookieConsentProvider = ({ children }: { children: ReactNode }) => 
       })
     );
     updateGtmConsent(prefs);
+    void syncPosthogConsent(prefs.analytics);
   };
 
   const acceptAll = () => {

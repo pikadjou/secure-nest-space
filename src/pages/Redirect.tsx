@@ -27,6 +27,7 @@ const SCOPE_MAP: Record<string, string> = {
   "pricing":      "/#pricing",
   "features":     "/#features",
   "cgu":          "/terms",
+  "privacy":      "/privacy",
 };
 
 // Pages de l'application : tant que le lancement n'a pas eu lieu, elles mènent à la page d'annonce.
